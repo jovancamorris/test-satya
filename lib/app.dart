@@ -16,6 +16,7 @@ class MyApp extends StatelessWidget {
       MaterialApp.router(
         debugShowCheckedModeBanner: false,
         title: 'Test Satya App',
+
         routerConfig: _appRouter.config(
           navigatorObservers: () => [AutoRouteObserver()],
         ),
